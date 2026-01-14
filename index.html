@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fundación Samara - Sembramos esperanza en cada niño</title>
+    <link rel="stylesheet" href="styles.css">
+    <!-- Tipografía elegante: Quicksand + Lora -->
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Quicksand:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="img/logo.jpeg" alt="Logo Fundación Samara" class="logo" />
+        </div>
+        <h1 class="nombre">Fundación Samara</h1>
+        <p class="eslogan">Sembramos esperanza en cada niño</p>
+    </header>
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#mision-vision">Misión y Visión</a></li>
+            <li><a href="#valores">Valores</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="mision-vision" class="mision-vision">
+            <div class="bloque mision">
+                <h2><span class="amarillo"></span> Misión</h2>
+                <p>Brindar apoyo integral a niños y niñas en situación de vulnerabilidad, promoviendo su bienestar físico, emocional, educativo y social, a través de programas de acompañamiento, protección y formación en valores, que fortalezcan su desarrollo y les permitan construir un futuro lleno de oportunidades.</p>
+            </div>
+            <div class="bloque vision">
+                <h2><span class="amarillo"></span> Visión</h2>
+                <p>Ser una fundación referente en la protección, educación y desarrollo integral de la niñez, creando oportunidades que permitan a cada niño y niña crecer en un entorno seguro, justo y lleno de esperanza, donde puedan alcanzar su máximo potencial y construir un futuro digno y feliz.</p>
+            </div>
+        </section>
+        <section id="valores" class="valores">
+            <h2>❤️ Valores</h2>
+            <div class="valores-grid">
+                <div class="valor"><b>Amor y respeto</b><br>Actuamos con empatía, cariño y respeto hacia cada niño y niña, reconociendo su dignidad y valor.</div>
+                <div class="valor"><b>Compromiso social</b><br>Trabajamos con responsabilidad y vocación de servicio para generar un impacto positivo y duradero en la vida de la niñez.</div>
+                <div class="valor"><b>Igualdad e inclusión</b><br>Promovemos la igualdad de oportunidades sin discriminación de ningún tipo.</div>
+                <div class="valor"><b>Transparencia</b><br>Actuamos con honestidad y claridad en el uso de los recursos y en nuestras acciones.</div>
+                <div class="valor"><b>Solidaridad</b><br>Fomentamos la cooperación y el apoyo mutuo entre personas, familias y comunidades.</div>
+                <div class="valor"><b>Responsabilidad</b><br>Cumplimos nuestros compromisos con ética, profesionalismo y dedicación.</div>
+                <div class="valor"><b>Esperanza</b><br>Creemos en el potencial de cada niño y niña para transformar su realidad y construir un futuro mejor.</div>
+                <div class="valor"><b>Trabajo en equipo</b><br>Creemos en la colaboración como base para lograr cambios reales y sostenibles.</div>
+            </div>
+            <div class="valores-alternativos">
+                <h3>🌼 Valores alternativos</h3>
+                <div class="enfoques-flex">
+                  <div class="enfoque"> <b>Enfoque educativo:</b><br> Educación, disciplina, respeto, superación.</div>
+                  <div class="enfoque"> <b>Enfoque cristiano:</b><br> Fe, amor, servicio, humildad, esperanza.</div>
+                  <div class="enfoque"> <b>Enfoque comunitario:</b><br> Participación, cooperación, justicia social.</div>
+                </div>
+            </div>
+        </section>
+        <section id="galeria" class="galeria">
+          <h2>📷 Galería</h2>
+          <div class="galeria-grid">
+            <!-- Ejemplo de imágenes reales para el modal -->
+            <div class="media-item" data-type="img" data-src="galeria1.jpg"><img src="/img/foto1.jpeg" alt="foto 1" /></div>
+            <div  class="media-item" data-type="video" data-src="video1.mp4"><img src="/img/img2.jpeg" alt="video 1" /></div>
+            <div class="media-item" data-type="img" data-src="galeria2.jpg"><img src="/img/img3.jpeg" alt="foto 2" /></div>
+            <div class="media-item" data-type="img" data-src="galeria3.jpg"><img src="/img/img4.jpeg" alt="foto 3" /></div>
+            <div class="media-item" data-type="img" data-src="galeria3.jpg"><img src="/img/img5.jpeg" alt="foto 4" /></div>
+            <div class="media-item" data-type="img" data-src="galeria3.jpg"><img src="/img/img6.jpeg" alt="foto 5" /></div>
+            <div class="media-item" data-type="img" data-src="galeria3.jpg"><img src="/img/img8.jpeg" alt="foto 6" /></div>
+            <div class="media-item" data-type="img" data-src="galeria3.jpg"><img src="/img/img7.jpeg" alt="foto 7" /></div>
+          </div>  
+          <!-- Modal para galería -->
+          <div id="modal-galeria" class="modal-galeria">
+              <div class="modal-galeria-content">
+                  <span id="modal-close" class="modal-close">&times;</span>
+                  <div id="modal-media">
+                    <!-- Aquí se inserta imagen o video -->
+                  </div>
+              </div>
+          </div>
+        </section>
+      <section id="contacto" class="contacto">
+    <h2>✉️ Contacto</h2>
+    <form class="formulario-contacto" action="https://formsubmit.co/victoreduardomarinaraque@gmail.com" method="POST">
+        <!-- Configuración de FormSubmit -->
+        <input type="hidden" name="_subject" value="Nuevo mensaje desde Fundación Samara">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_next" value="https://tupagina.com/gracias.html">
+        
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu correo electrónico" required>
+        <input type="tel" name="telefono" placeholder="Tu teléfono (opcional)">
+        <textarea name="mensaje" placeholder="Escribe tu mensaje..." required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+    <div id="mensaje-confirmacion" style="display:none; text-align:center; color: #2c5f2d; font-weight: bold; margin-top: 1rem;">
+        ¡Mensaje enviado correctamente! Te contactaremos pronto.
+    </div>
+</section>
+    </main>
+    <footer class="footer">
+        © 2026 Fundación Samara. Todos los derechos reservados.
+    </footer>
+    <script src="galeria-modal.js"></script>
+</body>
+</html>
